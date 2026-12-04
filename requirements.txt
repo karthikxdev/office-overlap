@@ -1,0 +1,2 @@
+matplotlib==3.10.8
+tzdata==2026.6
